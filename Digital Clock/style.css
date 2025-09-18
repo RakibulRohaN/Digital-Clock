@@ -1,0 +1,52 @@
+body{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: monospace;
+}
+#main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 100vh;
+}
+#contaner{
+     height: 350px;
+    width: 600px;
+    background: #874e69;
+    background: radial-gradient(circle,rgb(32, 29, 31) 0%, rgb(26, 27, 28) 100%);
+    margin-top: 50px; 
+    text-align: center; 
+    border-radius: 50px;  
+    box-shadow: 0px 0px 0px 20px;
+}
+h1{
+    
+    background: #22C1C3;
+   background: linear-gradient(0deg,rgb(12, 35, 82) 0%, rgb(43, 78, 220) 100%);
+    -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+    font-size: 50px;
+    font-weight: 600;
+}
+#date-div{
+    margin-right: 30px;
+    margin-left: 30px;
+    font-size: 20px;
+    background: #833AB4;
+   background: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+   
+}
+#clock-div{
+    margin-top: 30px;
+    margin-right: 30px;
+    margin-left: 30px;
+    font-size: 60px;
+   background: #0a0e4e;
+   background: linear-gradient(to right, #121FCF 0%, #CF1512 100%);
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+}
